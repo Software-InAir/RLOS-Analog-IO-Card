@@ -32,4 +32,7 @@
 	(lib (name "RT1206FRE0747KL") (type "KiCad") (uri "${KIPRJMOD}/Resistors/RT1206FRE0747KL") (options "") (descr ""))
 	(lib (name "ADAQ4224BBCZ") (type "KiCad") (uri "${KIPRJMOD}/ADC/ADAQ4224BBCZ/KiCADv6/footprints.pretty") (options "") (descr ""))
 	(lib (name "5536385-5") (type "KiCad") (uri "${KIPRJMOD}/Connectors/5536385-5") (options "") (descr ""))
+	(lib (name "1776511") (type "KiCad") (uri "${KIPRJMOD}/Connectors/1776511") (options "") (descr ""))
+	(lib (name "90-8") (type "KiCad") (uri "${KIPRJMOD}/Connectors/90-8") (options "") (descr ""))
+	(lib (name "1844223") (type "KiCad") (uri "${KIPRJMOD}/Connectors/1844223") (options "") (descr ""))
 )
